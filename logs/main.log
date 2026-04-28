@@ -1,0 +1,1496 @@
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+URL Launched
+Window maximized
+Exception Occuredinvalid selector: Unable to locate an element with the xpath expression //button[text()='Sign In / Sign Up' because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//button[text()='Sign In / Sign Up'' is not a valid XPath expression.
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a77ab649d5e0dba2b82addba1285ceb8, findElement {value=//button[text()='Sign In / Sign Up', using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56024}, goog:processID: 592, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56024/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a77ab649d5e0dba2b82addba1285ceb8
+Exception Occuredno such element: Unable to locate element: {"method":"css selector","selector":"#input\-Email"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a77ab649d5e0dba2b82addba1285ceb8, findElement {value=input-Email, using=id}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56024}, goog:processID: 592, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56024/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a77ab649d5e0dba2b82addba1285ceb8
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//button[text()='Sign in']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a77ab649d5e0dba2b82addba1285ceb8, findElement {value=//button[text()='Sign in'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56024}, goog:processID: 592, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56024/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a77ab649d5e0dba2b82addba1285ceb8
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+URL Launched
+Window maximized
+user clicked onlogged in
+user is successsfully logged in
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+URL Launched
+Window maximized
+user clicked onlogged in
+user is successsfully logged in
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+URL Launched
+Window maximized
+user clicked onlogged in
+user is successsfully logged in
+Reached method
+URL Launched
+Window maximized
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//input[@type='checkbox']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ad1c00da412ff04511a214b99ef7c1b0, findElement {using=xpath, value=//input[@type='checkbox']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56197}, goog:processID: 20880, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56197/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ad1c00da412ff04511a214b99ef7c1b0
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+URL Launched
+Window maximized
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//input[@type='checkbox']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ad1c00da412ff04511a214b99ef7c1b0, findElement {using=xpath, value=//input[@type='checkbox']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56197}, goog:processID: 20880, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56197/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ad1c00da412ff04511a214b99ef7c1b0
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+URL Launched
+Window maximized
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//input[@type='checkbox']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ad1c00da412ff04511a214b99ef7c1b0, findElement {using=xpath, value=//input[@type='checkbox']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56197}, goog:processID: 20880, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56197/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ad1c00da412ff04511a214b99ef7c1b0
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+URL Launched
+Window maximized
+user clicked onlogged in
+user is successsfully logged in
+Reached method
+URL Launched
+Window maximized
+Exception Occuredinvalid selector: Unable to locate an element with the xpath expression //button[text()='Framework' because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//button[text()='Framework'' is not a valid XPath expression.
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3231376d547c0bbc5ce43c1ae478e209, findElement {value=//button[text()='Framework', using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56329}, goog:processID: 14776, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56329/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3231376d547c0bbc5ce43c1ae478e209
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//input[@type='checkbox']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3231376d547c0bbc5ce43c1ae478e209, findElement {value=//input[@type='checkbox'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56329}, goog:processID: 14776, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56329/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3231376d547c0bbc5ce43c1ae478e209
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+URL Launched
+Window maximized
+Exception Occuredinvalid selector: Unable to locate an element with the xpath expression //button[text()='Framework' because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//button[text()='Framework'' is not a valid XPath expression.
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3231376d547c0bbc5ce43c1ae478e209, findElement {value=//button[text()='Framework', using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56329}, goog:processID: 14776, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56329/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3231376d547c0bbc5ce43c1ae478e209
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//input[@type='checkbox']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3231376d547c0bbc5ce43c1ae478e209, findElement {value=//input[@type='checkbox'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56329}, goog:processID: 14776, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56329/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3231376d547c0bbc5ce43c1ae478e209
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+URL Launched
+Window maximized
+Exception Occuredinvalid selector: Unable to locate an element with the xpath expression //button[text()='Framework' because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//button[text()='Framework'' is not a valid XPath expression.
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3231376d547c0bbc5ce43c1ae478e209, findElement {value=//button[text()='Framework', using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56329}, goog:processID: 14776, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56329/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3231376d547c0bbc5ce43c1ae478e209
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//input[@type='checkbox']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3231376d547c0bbc5ce43c1ae478e209, findElement {value=//input[@type='checkbox'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56329}, goog:processID: 14776, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56329/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3231376d547c0bbc5ce43c1ae478e209
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+URL Launched
+Window maximized
+user clicked onlogged in
+user is successsfully logged in
+Reached method
+URL Launched
+Window maximized
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//input[@type='checkbox']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [dc452c124c120ee02994f5dfe2fcb560, findElement {using=xpath, value=//input[@type='checkbox']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56384}, goog:processID: 11356, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56384/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: dc452c124c120ee02994f5dfe2fcb560
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+URL Launched
+Window maximized
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//input[@type='checkbox']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [dc452c124c120ee02994f5dfe2fcb560, findElement {using=xpath, value=//input[@type='checkbox']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56384}, goog:processID: 11356, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56384/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: dc452c124c120ee02994f5dfe2fcb560
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+URL Launched
+Window maximized
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//input[@type='checkbox']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [dc452c124c120ee02994f5dfe2fcb560, findElement {using=xpath, value=//input[@type='checkbox']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56384}, goog:processID: 11356, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56384/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: dc452c124c120ee02994f5dfe2fcb560
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+Reached method
+Reached method
+URL Launched
+URL Launched
+URL Launched
+Window maximized
+Window maximized
+Window maximized
+Reached method
+user clicked onlogged in
+URL Launched
+Window maximized
+user clicked onlogged in
+user clicked onlogged in
+Reached method
+URL Launched
+Window maximized
+user is successsfully logged in
+user clicked onlogged in
+user is successsfully logged in
+user is successsfully logged in
+user clicked onlogged in
+user is successsfully logged in
+user is successsfully logged in
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefinitions.Login.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefinitions.FilterByPrice.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefinitions.FilterByPrice.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefinitions.FilterByPrice.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefinitions.Login.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "pageobjects.LoginPage.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "pageobjects.LoginPage.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "pageobjects.LoginPage.driver" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefinitions.FilterByPrice.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefinitions.FilterByPrice.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefinitions.FilterByPrice.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefinitions.Login.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefinitions.FilterByPrice.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefinitions.FilterByPrice.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefinitions.FilterByPrice.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefinitions.Login.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefinitions.FilterByPrice.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefinitions.FilterByPrice.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefinitions.FilterByPrice.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefinitions.Login.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefinitions.FilterByPrice.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefinitions.FilterByPrice.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.get(String)" because "stepDefinitions.FilterByPrice.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+URL Launched
+Window maximized
+user clicked onlogged in
+Exception Occuredinvalid selector: Unable to locate an element with the xpath expression (div[@class='relative])[3] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '(div[@class='relative])[3]' is not a valid XPath expression.
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [df45243cf98c039d4c633613305d496a, findElement {using=xpath, value=(div[@class='relative])[3]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54067}, goog:processID: 14584, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: df45243cf98c039d4c633613305d496a
+Reached method
+Reached method
+Reached method
+URL Launched
+URL Launched
+URL Launched
+Window maximized
+Window maximized
+Window maximized
+user clicked onlogged in
+user clicked onlogged in
+user clicked onlogged in
+Exception Occuredinvalid selector: Unable to locate an element with the xpath expression (div[@class='relative])[3] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '(div[@class='relative])[3]' is not a valid XPath expression.
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [8d95ea81b4f5c2d12a94bde1fcb1f90a, findElement {value=(div[@class='relative])[3], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54246}, goog:processID: 15100, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8d95ea81b4f5c2d12a94bde1fcb1f90a
+Exception Occuredinvalid selector: Unable to locate an element with the xpath expression (div[@class='relative])[3] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '(div[@class='relative])[3]' is not a valid XPath expression.
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [e8d7b31655824fa72d7d00ef4dd99f9d, findElement {value=(div[@class='relative])[3], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54226}, goog:processID: 8900, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e8d7b31655824fa72d7d00ef4dd99f9d
+Exception Occuredinvalid selector: Unable to locate an element with the xpath expression (div[@class='relative])[3] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '(div[@class='relative])[3]' is not a valid XPath expression.
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [1116a84039fda9f8002d4f304c71bf4f, findElement {value=(div[@class='relative])[3], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54228}, goog:processID: 10900, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1116a84039fda9f8002d4f304c71bf4f
+Reached method
+Reached method
+Reached method
+URL Launched
+Window maximized
+URL Launched
+Window maximized
+URL Launched
+Window maximized
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//input[@type='checkbox']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [8d95ea81b4f5c2d12a94bde1fcb1f90a, findElement {value=//input[@type='checkbox'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54246}, goog:processID: 15100, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8d95ea81b4f5c2d12a94bde1fcb1f90a
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//input[@type='checkbox']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [1116a84039fda9f8002d4f304c71bf4f, findElement {value=//input[@type='checkbox'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54228}, goog:processID: 10900, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1116a84039fda9f8002d4f304c71bf4f
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//input[@type='checkbox']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [e8d7b31655824fa72d7d00ef4dd99f9d, findElement {value=//input[@type='checkbox'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54226}, goog:processID: 8900, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e8d7b31655824fa72d7d00ef4dd99f9d
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+Reached method
+Reached method
+URL Launched
+URL Launched
+Window maximized
+Window maximized
+URL Launched
+Window maximized
+user clicked onlogged in
+user clicked onlogged in
+user clicked onlogged in
+Exception Occuredinvalid selector: Unable to locate an element with the xpath expression (div[@class='relative])[3] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '(div[@class='relative])[3]' is not a valid XPath expression.
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [a7febdd423a91a41b4f233aed3d3b809, findElement {value=(div[@class='relative])[3], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54374}, goog:processID: 12584, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a7febdd423a91a41b4f233aed3d3b809
+Reached method
+Exception Occuredinvalid selector: Unable to locate an element with the xpath expression (div[@class='relative])[3] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '(div[@class='relative])[3]' is not a valid XPath expression.
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [f18254b6c9551e3254015a4c565a6cb0, findElement {value=(div[@class='relative])[3], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54384}, goog:processID: 6148, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f18254b6c9551e3254015a4c565a6cb0
+Exception Occuredinvalid selector: Unable to locate an element with the xpath expression (div[@class='relative])[3] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '(div[@class='relative])[3]' is not a valid XPath expression.
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [fba8e2be785048335463471c4b2e2527, findElement {value=(div[@class='relative])[3], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54383}, goog:processID: 3520, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: fba8e2be785048335463471c4b2e2527
+Reached method
+URL Launched
+Reached method
+Window maximized
+URL Launched
+URL Launched
+Window maximized
+Window maximized
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//input[@type='checkbox']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [a7febdd423a91a41b4f233aed3d3b809, findElement {value=//input[@type='checkbox'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54374}, goog:processID: 12584, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a7febdd423a91a41b4f233aed3d3b809
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//input[@type='checkbox']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [f18254b6c9551e3254015a4c565a6cb0, findElement {value=//input[@type='checkbox'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54384}, goog:processID: 6148, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f18254b6c9551e3254015a4c565a6cb0
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//input[@type='checkbox']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [fba8e2be785048335463471c4b2e2527, findElement {value=//input[@type='checkbox'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54383}, goog:processID: 3520, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: fba8e2be785048335463471c4b2e2527
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+URL Launched
+Window maximized
+user clicked onlogged in
+Exception Occuredinvalid selector: Unable to locate an element with the xpath expression (div[@class='relative])[3] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '(div[@class='relative])[3]' is not a valid XPath expression.
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [baf3ad31e5c9168f4ccb749f7b29c3c2, findElement {using=xpath, value=(div[@class='relative])[3]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54541}, goog:processID: 7536, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: baf3ad31e5c9168f4ccb749f7b29c3c2
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//button[text()='Clear Filters']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [baf3ad31e5c9168f4ccb749f7b29c3c2, findElement {using=xpath, value=//button[text()='Clear Filters']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54541}, goog:processID: 7536, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: baf3ad31e5c9168f4ccb749f7b29c3c2
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//input[@placeholder='Search Flowers...']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [baf3ad31e5c9168f4ccb749f7b29c3c2, findElement {using=xpath, value=//input[@placeholder='Search Flowers...']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54541}, goog:processID: 7536, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: baf3ad31e5c9168f4ccb749f7b29c3c2
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//*[@data-testid='toggle-cart']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [baf3ad31e5c9168f4ccb749f7b29c3c2, findElement {using=xpath, value=//*[@data-testid='toggle-cart']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54541}, goog:processID: 7536, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: baf3ad31e5c9168f4ccb749f7b29c3c2
+Exception Occuredno such element: Unable to locate element: {"method":"css selector","selector":".text\-gray\-600"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [baf3ad31e5c9168f4ccb749f7b29c3c2, findElement {using=class name, value=text-gray-600}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54541}, goog:processID: 7536, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: baf3ad31e5c9168f4ccb749f7b29c3c2
+Reached method
+Reached method
+Reached method
+URL Launched
+URL Launched
+URL Launched
+Window maximized
+Window maximized
+Window maximized
+user clicked onlogged in
+user clicked onlogged in
+user clicked onlogged in
+Exception Occuredinvalid selector: Unable to locate an element with the xpath expression (div[@class='relative])[3] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '(div[@class='relative])[3]' is not a valid XPath expression.
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [83f895171f9d243d727d1f778fe0b26f, findElement {using=xpath, value=(div[@class='relative])[3]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54744}, goog:processID: 7804, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 83f895171f9d243d727d1f778fe0b26f
+Exception Occuredinvalid selector: Unable to locate an element with the xpath expression (div[@class='relative])[3] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '(div[@class='relative])[3]' is not a valid XPath expression.
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [1b9221e80bd6a04116af4fb6bed783c1, findElement {using=xpath, value=(div[@class='relative])[3]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54723}, goog:processID: 20648, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1b9221e80bd6a04116af4fb6bed783c1
+Exception Occuredinvalid selector: Unable to locate an element with the xpath expression (div[@class='relative])[3] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '(div[@class='relative])[3]' is not a valid XPath expression.
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [293a0c8e99f1f8ce1f1230b8f5672bff, findElement {using=xpath, value=(div[@class='relative])[3]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54724}, goog:processID: 816, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 293a0c8e99f1f8ce1f1230b8f5672bff
+Reached method
+Reached method
+Reached method
+Framework URL Launched
+Framework URL Launched
+Framework URL Launched
+Exception Occuredinvalid selector: Unable to locate an element with the xpath expression //select[option[text()='Filter by Price'] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//select[option[text()='Filter by Price']' is not a valid XPath expression.
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [83f895171f9d243d727d1f778fe0b26f, findElement {using=xpath, value=//select[option[text()='Filter by Price']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54744}, goog:processID: 7804, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 83f895171f9d243d727d1f778fe0b26f
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Exception Occuredinvalid selector: Unable to locate an element with the xpath expression //select[option[text()='Filter by Price'] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//select[option[text()='Filter by Price']' is not a valid XPath expression.
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [293a0c8e99f1f8ce1f1230b8f5672bff, findElement {using=xpath, value=//select[option[text()='Filter by Price']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54724}, goog:processID: 816, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 293a0c8e99f1f8ce1f1230b8f5672bff
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Exception Occuredinvalid selector: Unable to locate an element with the xpath expression //select[option[text()='Filter by Price'] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//select[option[text()='Filter by Price']' is not a valid XPath expression.
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [1b9221e80bd6a04116af4fb6bed783c1, findElement {using=xpath, value=//select[option[text()='Filter by Price']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54723}, goog:processID: 20648, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1b9221e80bd6a04116af4fb6bed783c1
+Exception OccuredCannot invoke "org.openqa.selenium.WebElement.getTagName()" because "element" is null
+Reached method
+Reached method
+Reached method
+URL Launched
+URL Launched
+URL Launched
+Window maximized
+Window maximized
+Window maximized
+user clicked onlogged in
+user clicked onlogged in
+Exception Occuredelement click intercepted: Element <button class="px-3 py-1.5 rounded-md text-sm font-medium transition-colors bg-bg-subtle text-text-secondary hover:bg-bg-hover">...</button> is not clickable at point (717, 92). Other element would receive the click: <section id="landing-section" class="w-full min-h-screen flex items-center bg-mesh px-4 sm:px-6 lg:px-8 py-12 sm:py-16 md:py-24">...</section>
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [1f01c2a2a4dbe926a36599cefe517066, clickElement {id=f.3315B6CA41C74BA1D6A03F712635B1D2.d.3D9DD909AA5234A28862336F45400A25.e.61}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55017}, goog:processID: 2636, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: chrome on windows (1f01c2a2a4dbe926a36599cefe517066)] -> xpath: //button[text()='Login']]
+Session ID: 1f01c2a2a4dbe926a36599cefe517066
+Exception Occuredinvalid selector: Unable to locate an element with the xpath expression (div[@class='relative])[3] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '(div[@class='relative])[3]' is not a valid XPath expression.
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [b239d246961b5586f89925c0c8f36f88, findElement {value=(div[@class='relative])[3], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55028}, goog:processID: 11692, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b239d246961b5586f89925c0c8f36f88
+Exception Occuredinvalid selector: Unable to locate an element with the xpath expression (div[@class='relative])[3] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '(div[@class='relative])[3]' is not a valid XPath expression.
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [c51813784eae88cc0e989fc6f04a8da3, findElement {value=(div[@class='relative])[3], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55019}, goog:processID: 7364, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c51813784eae88cc0e989fc6f04a8da3
+Reached method
+Reached method
+Exception Occuredno such element: Unable to locate element: {"method":"css selector","selector":"#input\-Email"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [1f01c2a2a4dbe926a36599cefe517066, findElement {value=input-Email, using=id}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55017}, goog:processID: 2636, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1f01c2a2a4dbe926a36599cefe517066
+Framework URL Launched
+Framework URL Launched
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//button[text()='Sign in']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [1f01c2a2a4dbe926a36599cefe517066, findElement {value=//button[text()='Sign in'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55017}, goog:processID: 2636, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1f01c2a2a4dbe926a36599cefe517066
+Exceptionoccuredinvalid selector: Unable to locate an element with the xpath expression //p[contains(@data-testid,'flower-price')]) because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//p[contains(@data-testid,'flower-price')])' is not a valid XPath expression.
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [b239d246961b5586f89925c0c8f36f88, findElement {value=//p[contains(@data-testid,'flower-price')]), using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55028}, goog:processID: 11692, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b239d246961b5586f89925c0c8f36f88
+Exceptionoccuredinvalid selector: Unable to locate an element with the xpath expression //p[contains(@data-testid,'flower-price')]) because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//p[contains(@data-testid,'flower-price')])' is not a valid XPath expression.
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [c51813784eae88cc0e989fc6f04a8da3, findElement {value=//p[contains(@data-testid,'flower-price')]), using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55019}, goog:processID: 7364, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c51813784eae88cc0e989fc6f04a8da3
+Reached method
+Framework URL Launched
+Exceptionoccuredinvalid selector: Unable to locate an element with the xpath expression //p[contains(@data-testid,'flower-price')]) because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//p[contains(@data-testid,'flower-price')])' is not a valid XPath expression.
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [1f01c2a2a4dbe926a36599cefe517066, findElement {value=//p[contains(@data-testid,'flower-price')]), using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55017}, goog:processID: 2636, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1f01c2a2a4dbe926a36599cefe517066
+Reached method
+Reached method
+Reached method
+URL Launched
+URL Launched
+URL Launched
+Window maximized
+Window maximized
+Window maximized
+user clicked onlogged in
+user clicked onlogged in
+user clicked onlogged in
+user is successsfully logged in
+user is successsfully logged in
+user is successsfully logged in
+Reached method
+Framework URL Launched
+Reached method
+Framework URL Launched
+Reached method
+Framework URL Launched
+Working fine
+Working fine
+Working fine
+Working fine
+Working fine
+Working fine
+Reached method
+URL Launched
+Window maximized
+user clicked onlogged in
+user is successsfully logged in
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//button[text()='Clear Filters']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [0591652d046333a126aa82e11dd7975d, findElement {using=xpath, value=//button[text()='Clear Filters']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55876}, goog:processID: 4288, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0591652d046333a126aa82e11dd7975d
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//input[@placeholder='Search Flowers...']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [0591652d046333a126aa82e11dd7975d, findElement {using=xpath, value=//input[@placeholder='Search Flowers...']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55876}, goog:processID: 4288, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0591652d046333a126aa82e11dd7975d
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//*[@data-testid='toggle-cart']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [0591652d046333a126aa82e11dd7975d, findElement {using=xpath, value=//*[@data-testid='toggle-cart']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55876}, goog:processID: 4288, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0591652d046333a126aa82e11dd7975d
+Exception Occuredno such element: Unable to locate element: {"method":"css selector","selector":".text\-gray\-600"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [0591652d046333a126aa82e11dd7975d, findElement {using=class name, value=text-gray-600}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55876}, goog:processID: 4288, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0591652d046333a126aa82e11dd7975d
+Reached method
+URL Launched
+Window maximized
+user clicked onlogged in
+user is successsfully logged in
+Reached method
+Framework URL Launched
+clear filter is applied
+item addedto cart
+Exception Occuredelement click intercepted: Element <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="cursor-pointer text-green-700" data-testid="toggle-cart" height="23" width="23" xmlns="http://www.w3.org/2000/svg">...</svg> is not clickable at point (1125, 23). Other element would receive the click: <button class="flex items-center space-x-2 lg:space-x-3 p-1.5 md:p-2 rounded-full hover:bg-bg-subtle transition-all duration-300 group">...</button>
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [eed4ae19c5da36143be04a736a33c117, clickElement {id=f.18C6FD81D28612F6B88CAD1F96E99AF8.d.D2C9BF22139E5BD36A2125564782380A.e.103}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56441}, goog:processID: 13096, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: chrome on windows (eed4ae19c5da36143be04a736a33c117)] -> xpath: //*[@data-testid='toggle-cart']]
+Session ID: eed4ae19c5da36143be04a736a33c117
+Reached method
+URL Launched
+Window maximized
+Reached method
+user clicked onlogged in
+URL Launched
+Window maximized
+user is successsfully logged in
+user clicked onlogged in
+Reached method
+Framework URL Launched
+user is successsfully logged in
+clear filter is applied
+Reached method
+Framework URL Launched
+clear filter is applied
+item addedto cart
+Exception Occuredelement click intercepted: Element <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="cursor-pointer text-green-700" data-testid="toggle-cart" height="23" width="23" xmlns="http://www.w3.org/2000/svg">...</svg> is not clickable at point (1125, 23). Other element would receive the click: <button class="flex items-center space-x-2 lg:space-x-3 p-1.5 md:p-2 rounded-full hover:bg-bg-subtle transition-all duration-300 group">...</button>
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [2128348e2d3f56cf3e48d9abf702b09a, clickElement {id=f.7DAD2E5870460C1C0EC0D29EC6F244C7.d.5C5727909D49170F2F5B007F29614508.e.100}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57106}, goog:processID: 14116, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: chrome on windows (2128348e2d3f56cf3e48d9abf702b09a)] -> xpath: //*[@data-testid='toggle-cart']]
+Session ID: 2128348e2d3f56cf3e48d9abf702b09a
+item addedto cart
+Exception Occuredelement click intercepted: Element <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="cursor-pointer text-green-700" data-testid="toggle-cart" height="23" width="23" xmlns="http://www.w3.org/2000/svg">...</svg> is not clickable at point (1125, 23). Other element would receive the click: <button class="flex items-center space-x-2 lg:space-x-3 p-1.5 md:p-2 rounded-full hover:bg-bg-subtle transition-all duration-300 group">...</button>
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [fae700463f5febad1ff6c48305f05012, clickElement {id=f.87314D2BC49BF10B38E7B509A247833A.d.3214CA53D04949E0444C6730CA519DB7.e.104}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57138}, goog:processID: 13928, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: chrome on windows (fae700463f5febad1ff6c48305f05012)] -> xpath: //*[@data-testid='toggle-cart']]
+Session ID: fae700463f5febad1ff6c48305f05012
+Reached method
+URL Launched
+Window maximized
+user clicked onlogged in
+user is successsfully logged in
+Reached method
+Framework URL Launched
+clear filter is applied
+item addedto cart
+Exception Occuredelement click intercepted: Element <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="cursor-pointer text-green-700" data-testid="toggle-cart" height="23" width="23" xmlns="http://www.w3.org/2000/svg">...</svg> is not clickable at point (1125, 11). Other element would receive the click: <header class="bg-bg-card shadow-lg border-b border-border-light/50 sticky top-0 z-50 py-2 md:py-3">...</header>
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [62bcb3fa43d07725ed278564f248f0e1, clickElement {id=f.55638049C3E03A2CCFBE28D2512AC7EE.d.8CA456B8EFC7DAB7F160703B680F8541.e.107}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57609}, goog:processID: 22344, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: chrome on windows (62bcb3fa43d07725ed278564f248f0e1)] -> xpath: //*[@data-testid='toggle-cart']]
+Session ID: 62bcb3fa43d07725ed278564f248f0e1
+Reached method
+URL Launched
+Window maximized
+user clicked onlogged in
+user is successsfully logged in
+Reached method
+Framework URL Launched
+clear filter is applied
+item addedto cart
+Exception Occuredelement click intercepted: Element <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="cursor-pointer text-green-700" data-testid="toggle-cart" height="23" width="23" xmlns="http://www.w3.org/2000/svg">...</svg> is not clickable at point (1125, 11). Other element would receive the click: <header class="bg-bg-card shadow-lg border-b border-border-light/50 sticky top-0 z-50 py-2 md:py-3">...</header>
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [7634b0deda68fbc74f2fc8e96222a563, clickElement {id=f.51D199A672D088E61DC096469560ACA0.d.7EB6C4F1250A45DD8769EFEF6D9DEE9B.e.107}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60308}, goog:processID: 17852, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: chrome on windows (7634b0deda68fbc74f2fc8e96222a563)] -> xpath: //*[@data-testid='toggle-cart']]
+Session ID: 7634b0deda68fbc74f2fc8e96222a563
+Reached method
+URL Launched
+Window maximized
+user clicked onlogged in
+user is successsfully logged in
+Reached method
+Framework URL Launched
+clear filter is applied
+item addedto cart
+Exception Occuredelement click intercepted: Element <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="cursor-pointer text-green-700" data-testid="toggle-cart" height="23" width="23" xmlns="http://www.w3.org/2000/svg">...</svg> is not clickable at point (1129, 11). Other element would receive the click: <header class="bg-bg-card shadow-lg border-b border-border-light/50 sticky top-0 z-50 py-2 md:py-3">...</header>
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [5ffd01a7b869d07176b842901de61b85, clickElement {id=f.A7779FD83F9B9D8918D37FBA9542D9BE.d.A9FF155394D0903759759186FE23BC1F.e.107}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60427}, goog:processID: 12140, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: chrome on windows (5ffd01a7b869d07176b842901de61b85)] -> xpath: //*[@data-testid='toggle-cart']]
+Session ID: 5ffd01a7b869d07176b842901de61b85
+Reached method
+URL Launched
+Window maximized
+user clicked onlogged in
+user is successsfully logged in
+Reached method
+Framework URL Launched
+clear filter is applied
+item addedto cart
+Exception Occuredelement click intercepted: Element <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="cursor-pointer text-green-700" data-testid="toggle-cart" height="23" width="23" xmlns="http://www.w3.org/2000/svg">...</svg> is not clickable at point (1129, 11). Other element would receive the click: <header class="bg-bg-card shadow-lg border-b border-border-light/50 sticky top-0 z-50 py-2 md:py-3">...</header>
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [b496e53eab12ee1436dccf2b660be7c8, clickElement {id=f.9EAA3862A0CD21C817E1215BFB8658AF.d.2A733B48A00313D3E2920D10F57FCA48.e.106}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60564}, goog:processID: 13584, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.20.3:4444/sess..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: chrome on windows (b496e53eab12ee1436dccf2b660be7c8)] -> xpath: //*[@data-testid='toggle-cart']]
+Session ID: b496e53eab12ee1436dccf2b660be7c8
+Reached method
+URL Launched
+Window maximized
+user clicked onlogged in
+user is successsfully logged in
+Reached method
+Framework URL Launched
+clear filter is applied
+item addedto cart
+correct item addedto cart
+correct item addedto cart
+TestCase is passed
+Reached method
+Reached method
+Reached method
+Reached method
+URL Launched
+URL Launched
+URL Launched
+Window maximized
+URL Launched
+Window maximized
+Window maximized
+Window maximized
+user clicked onlogged in
+user clicked onlogged in
+user clicked onlogged in
+user clicked onlogged in
+user is successsfully logged in
+user is successsfully logged in
+Reached method
+user is successsfully logged in
+user is successsfully logged in
+Framework URL Launched
+Reached method
+Framework URL Launched
+Reached method
+Framework URL Launched
+clear filter is applied
+Working fine
+Working fine
+Working fine
+Working fine
+Working fine
+Reached method
+URL Launched
+Window maximized
+item addedto cart
+user clicked onlogged in
+correct item addedto cart
+correct item addedto cart
+TestCase is passed
+user is successsfully logged in
+Reached method
+Framework URL Launched
+Working fine
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Exception Occuredno such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='commonModal__close']"}
+  (Session info: chrome=147.0.7727.101)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [d1374b1cea973a2ed1b3a7bdca065efc, findElement {using=xpath, value=//span[@class='commonModal__close']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.101, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54431}, goog:processID: 10816, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.1.9:4444/sessi..., se:cdpVersion: 147.0.7727.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d1374b1cea973a2ed1b3a7bdca065efc
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+Reached method
+URL Launched
+URL Launched
+Window maximized
+Window maximized
+Reached method
+Reached method
+URL Launched
+URL Launched
+Window maximized
+Window maximized
+Reached method
+Reached method
+URL Launched
+URL Launched
+Window maximized
+Window maximized
+Reached method
+Reached method
+URL Launched
+Window maximized
+URL Launched
+Window maximized
+Reached method
+Reached method
+URL Launched
+Window maximized
+URL Launched
+Window maximized
+Reached method
+Reached method
+URL Launched
+Window maximized
+URL Launched
+Window maximized
+Reached method
+Reached method
+URL Launched
+URL Launched
+Window maximized
+Window maximized
+Reached method
+Reached method
+URL Launched
+Window maximized
+URL Launched
+Window maximized
+Reached method
+Reached method
+URL Launched
+Window maximized
+URL Launched
+Window maximized
+Reached method
+Reached method
+URL Launched
+URL Launched
+Window maximized
+Window maximized
+Reached method
+Reached method
+URL Launched
+Window maximized
+URL Launched
+Window maximized
+Reached method
+Reached method
+URL Launched
+Window maximized
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+Reached method
+URL Launched
+Window maximized
+URL Launched
+Window maximized
+Reached method
+Reached method
+URL Launched
+URL Launched
+Window maximized
+Window maximized
+Reached method
+Reached method
+URL Launched
+Window maximized
+URL Launched
+Window maximized
+Reached method
+Reached method
+URL Launched
+URL Launched
+Window maximized
+Window maximized
+Reached method
+Reached method
+URL Launched
+URL Launched
+Window maximized
+Window maximized
+Reached method
+Reached method
+URL Launched
+URL Launched
+Window maximized
+Window maximized
+Reached method
+Reached method
+URL Launched
+URL Launched
+Window maximized
+Window maximized
+Reached method
+Reached method
+URL Launched
+Window maximized
+URL Launched
+Window maximized
+Reached method
+Reached method
+URL Launched
+URL Launched
+Window maximized
+Window maximized
+Reached method
+Reached method
+URL Launched
+URL Launched
+Window maximized
+Window maximized
+Reached method
+Reached method
+Reached method
+Reached method
+URL Launched
+URL Launched
+Window maximized
+Window maximized
+Reached method
+Reached method
+URL Launched
+URL Launched
+Window maximized
+Window maximized
+Reached method
+Reached method
+URL Launched
+URL Launched
+Window maximized
+Window maximized
+Reached method
+Reached method
+URL Launched
+Window maximized
+URL Launched
+Window maximized
+Reached method
+Reached method
+URL Launched
+Window maximized
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Reached method
+URL Launched
+Window maximized
+Origin Selected
+destination selected
+date clicked
+Reached method
+URL Launched
+Window maximized
+Origin Selected
+Destinaton Selected
+date clicked

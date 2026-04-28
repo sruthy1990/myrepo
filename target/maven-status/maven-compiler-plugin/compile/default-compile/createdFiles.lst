@@ -1,0 +1,4 @@
+pageobjects\LoginPage.class
+pageobjects\App.class
+pageobjects\PriceFilterPage.class
+base\Base.class
